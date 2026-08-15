@@ -1,0 +1,22 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.11f1 (3000ef702840) revision 3145967'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'pt' Physical Memory: 15465 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Romero-PC" at "2026-08-15T03:30:18.809141Z"
+Process architecture: x64
+Date: 2026-08-15T03:30:18Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Unity.exe
+-projectPath
+C:\Users\Romero-PC\.gemini\antigravity\scratch\DarkFantasy
+-executeMethod
+SetupGameScene.Execute
+-quit
+-batchmode
+-logFile
+C:\Users\Romero-PC\.gemini\antigravity\scratch\DarkFantasy\Setup3.log
+Successfully changed project path to: C:\Users\Romero-PC\.gemini\antigravity\scratch\DarkFantasy
+C:/Users/Romero-PC/.gemini/antigravity/scratch/DarkFantasy
+Exiting without the bug reporter. Application will terminate with return code 1

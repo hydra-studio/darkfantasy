@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2ed16b4927c0934f96004071cd2e338, type: 3}
+  m_Name: LightningData
+  m_EditorClassIdentifier: Assembly-CSharp::SkillData
+  skillID: 2
+  skillName: Lightning
+  aoeRadius: 2
+  castTime: 0
+  cooldown: 4
+  skillColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  effectPrefab: {fileID: 774015688688654100, guid: 9ca59b3265d9577408013082082d01de, type: 3}
